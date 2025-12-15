@@ -1,0 +1,195 @@
+import React from "react";
+const Header = () => {
+  return (
+    <header className="p-5   flex  justify-between gap-2 bg-gradient-to-l from-cyan-900 to-gray-900">
+      <h1 className="text-4xl px-12 py-3 font-bold">Paras Baraiya</h1>
+      <nav>
+        <ul className="flex px-12 py-5  justify-center text-2xl gap-7">
+          <li><a href="#home" className="hover:text-gray-400 hover:underline">Home</a></li>
+          <li><a href="#about" className="hover:text-gray-400 hover:underline">About</a></li>
+          <li><a href="#skills" className="hover:text-gray-400 hover:underline">Skills</a></li>
+          <li><a href="#projects" className="hover:text-gray-400 hover:underline">Projects</a></li>
+          <li><a href="#contact" className="hover:text-gray-400 hover:underline">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+  );
+};
+
+export default Header;
+
+
+import React from "react";
+
+const Home = () => {
+  return (
+    <section id="home" className="h-screen w-full  text-black flex justify-center bg-gradient-to-l from-cyan-900 to-gray-900 ">
+      <div class="grid place-items-center  "> 
+        <div className=" grid md:grid-cols-2  gap-5    ">
+          <div className="  h-55     w-[100%] rounded-2xl border-gray-900     ">
+            <img src="src\passport_size_photo.jpg" alt="Profile Photo" className="w-80 object-fit h-80 rounded-2xl object-cover border-2 border-gray-40 mb-8" />
+          </div>
+          <div className="  h-55    w-[100%] rounded-2xl border-gray-900     ">
+           <h4 className="text-xl font-bold ">Hello, I'm </h4>
+           <h1 className="text-5xl font-bold">Paras Baraiya </h1>
+           <p className=" text-3xl font-bold text-gray-500 mt-4"> Software Engineer </p>
+          <div className="  mt-4  ">
+            <a href="src\LDCE_COMPUTER_PARAS_BARAIYA_RESUME.pdf" className="mt-6 px-6 py-2 m-3  font-bold text-black border-2 border-black rounded-l-full rounded-r-full hover:bg-gray-900 hover:text-white ">
+              Resume
+            </a>
+            <a href="#contact" className="mt-6 px-6 py-2 bg-gray-900 font-bold text-white border-2 border-black rounded-l-full rounded-r-full hover:bg-white hover:text-black ">
+              Contact Info
+            </a>
+          </div><div className=" flex flex-row ml-24 mt-5  gap-3 ">
+            <a href="https://www.linkedin.com/in/paras-baraiya-65188931b/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Linkedin_circle_black-512.png?20190209090242" alt="Linkedin" className="h-8 w-8 object-fit  rounded object-cover   " /> </a>
+            <a href="https://github.com/Paras-Baraiya"><img src="https://icons.veryicon.com/png/o/object/material_design_icons/github-circle-1.png" alt="Github" className="h-8 w-8 object-fit  rounded object-cover  " /></a>    </div></div>
+       </div>
+      </div>
+    </section>
+  );
+};
+
+export default Home;
+
+
+import React from "react";
+
+const About = () => {
+  return (
+    <section id="about" className=" h-screen w-full  text-black bg-gradient-to-l  from-cyan-900 to-gray-900  ">
+      <h2 className="text-4xl font-bold  underline flex h-[25%] p-10 flex-col  text-center justify-end  w-full  hover:scale-110 transition   ">About Me</h2>
+
+      <div class="grid place-items-center ">
+        <div className=" grid md:grid-cols-[40%_60%]  gap-2  m-8  ">
+          <div class=" flex  ml-auto   ">
+           <img src="src\passport_size_photo.jpg" alt="photo" className="w-60 h-60 border-2 mt-12  border-gray-40 rounded-3xl " />
+          </div>
+          <div class="  flex   m-5 flex-col ">
+            <div className=" h-55 p-5  border-2   rounded-2xl  border-gray-900 shadow-lg hover:scale-105 transition">
+            <h1 className="text-center text-3xl font-bold">Enducation</h1> <br />
+            <p className="text-gray-400 text-center text-xl ">BE in Computer at L.D. College of Engineering, Ahmedabad</p>
+          </div>
+
+          <p className="flex text-xl   p-2 m-4">
+            I’m a final-year Computer Science student at LD College of Engineering with a passion for web development and the MERN stack (MongoDB, Express.js, React, Node.js). I enjoy building dynamic, responsive web applications and am dedicated to learning the latest technologies to create impactful, user-friendly, and scalable solutions.
+          </p>
+        </div>
+        </div>
+
+      </div>
+
+    </section>
+  );
+};
+
+export default About;
+
+
+import React from "react";
+
+const Skills = () => {
+  const skills = ["HTML", "CSS", "JavaScript", "React", "Node.js", "Tailwind CSS"];
+  const other =["Github/Git","Postman Testing","Critical Thinking","Communication","Teamwork"];
+  return (
+    <section id="skills" className="  p-10 w-full text-black bg-gradient-to-l from-cyan-900 to-gray-900">
+      <h2 className="text-4xl font-bold  underline flex  m-5 flex-col  h-[25%] text-center justify-end  w-full   hover:scale-110 transition   ">Skills</h2>
+     <div class="grid place-items-center ">
+       <div className=" grid md:grid-cols-2  gap-8 px-6 m-8   ">
+          <div className="  h-55 p-8  border-2  w-[100%] rounded-2xl border-gray-900     ">
+          <h1 className=" text-center text-gray-400 font-bold text-3xl ">Web/App Development</h1>
+          {skills.map((skill, i) => (
+            <p key={i} className=" text-black text-2xl m-2 flex flex-row "><img src="src\checkmark.png" alt="checkmark" className="h-8 w-8 object-fit  rounded-full object-cover " /> {skill} </p>
+          ))}
+           </div>
+        
+        <div className="h-55  p-8 border-2 w-[100%]  border-gray-900 rounded-2xl  ">
+          <h1 className=" text-center text-gray-400 font-bold text-3xl  ">Other Skills</h1>
+           {other.map((other,j ) => (
+            <p key={j} className=" text-black text-2xl m-2 flex flex-row"><img src="src\checkmark.png" alt="checkmark" className="h-8 w-8 object-fit  rounded-full object-cover " /> {other}</p>
+          ))
+           }
+        </div>
+        </div>
+        </div>
+    </section>
+  );
+};
+
+export default Skills;
+
+
+import React from "react";
+
+const Projects = () => {
+  const projects = [
+    { title: "Portfolio Website", desc: "My personal portfolio using React.", link: "#" },
+    { title: "Todo App", desc: "A simple todo app with CRUD features.", link: "#" },
+    { title: "E-commerce Site", desc: "A mock shopping site using React & Node.", link: "#" },
+  ];
+
+  return (
+    <section id="projects" className=" w-full p-10 bg-gradient-to-l from-cyan-900 to-gray-900  text-black">
+      <h2 className="text-4xl font-bold  underline flex   flex-col  text-center justify-end  w-full hover:scale-110 transition  ">Projects</h2>
+      <div className="grid md:grid-cols-3   gap-6 px-6 mt-8 ">
+        {projects.map((proj, i) => (
+          <div key={i} className="  p-6 rounded-lg border-gray-900  border-2 shadow shadow-lg hover:scale-105 transition">
+            <h3 className="text-xl font-semibold mb-2">{proj.title}</h3>
+            <p className="text-gray-400">{proj.desc}</p>
+            <a href={proj.link} className="text-blue-500 hover:underline mt-2 block">View Project</a>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+export default Projects;
+
+
+import React from 'react'
+
+const Contact = () => {
+  return (
+   <section id="contact" class="w-full p-10 bg-gradient-to-l from-cyan-900 to-gray-900  text-black flex items-center justify-center">
+    <h2 className="text-4xl font-bold  underline flex   flex-col  text-center justify-end  w-full  hover:scale-110 transition ">Contact Me</h2>
+  <div class=" border-2 border-gray-900 rounded-2xl shadow-2xl p-10 max-w-3xl w-full">
+    
+    {/* <!-- Heading --> */}
+    <h2 class="text-4xl font-bold text-center mb-8 text-black"> Get in Touch</h2>
+    
+     {/* Contact Cards  */}
+    <div class="grid md:grid-cols-3 gap-6  text-center">
+      
+      {/* <!-- Email --> */}
+      <div class=" text-white  rounded-xl p-6 shadow-lg hover:scale-105 transition border-gray-900  border-2">
+        <h3 class="text-xl font-semibold mb-2 text-black">Email</h3>
+        <a href="mailto:parasbaraiya243@gmail.com" class="flex justify-center  text-sm text-gray-400 ">parasbaraiya243@gmail.com</a>
+      </div>
+      
+      {/* <!-- Phone --> */}
+      <div class=" text-white rounded-xl p-6 shadow-lg hover:scale-105 transition border-gray-900  border-2">
+        <h3 class="text-xl font-semibold mb-2 text-black">Phone</h3>
+        <a href="tel:+918780708746" class="block text-gray-400">+91 8780708746</a>
+      </div>
+      
+      {/* <!-- Location --> */}
+      <div class=" text-white rounded-xl p-6 shadow-lg hover:scale-105 transition border-gray-900  border-2">
+        <h3 class="text-xl font-semibold mb-2 text-black">Location</h3>
+        <p className='text-gray-400'>Ahmedabad, India</p>
+      </div>
+    </div>
+
+    {/* <!-- Social Links --> */}
+    <div class="flex flex-row  justify-center gap-6 mt-10">
+      <a href="https://github.com/yourprofile" target="_blank" class="text-black hover:text-white flex flex-row gap-1 text-2xl"><img src="https://icons.veryicon.com/png/o/object/material_design_icons/github-circle-1.png" alt="Github" className="h-8 w-8 object-fit  rounded object-cover  "/> GitHub</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" class="text-black hover:text-white  flex flex-row gap-1 text-2xl"><img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Linkedin_circle_black-512.png?20190209090242" alt="Linkedin" className="h-8 w-8 object-fit  rounded object-cover   " /> LinkedIn</a>
+      <a href="https://twitter.com/yourprofile" target="_blank" class="text-black hover:text-white flex flex-row gap-1 text-2xl"> <img src="https://cdn.prod.website-files.com/5d66bdc65e51a0d114d15891/64cebdd90aef8ef8c749e848_X-EverythingApp-Logo-Twitter.jpg" alt="Twitter" className="h-8 w-8 object-fit  rounded-full object-cover   " />Twitter</a>
+    </div>
+  </div>
+</section>
+
+  )
+}
+
+export default Contact
+
