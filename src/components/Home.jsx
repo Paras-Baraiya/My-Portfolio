@@ -28,7 +28,7 @@ const Home = () => {
           {/* Buttons */}
           <div className="mt-6 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
             <a
-              href="src\LDCE_COMPUTER_PARAS_BARAIYA_RESUME.pdf"
+              href="src/ParasBaraiyaResume.pdf"
               download
               className="px-6 py-2 font-bold text-black border-2 border-black rounded-full hover:bg-gray-900 hover:text-white transition"
             >
